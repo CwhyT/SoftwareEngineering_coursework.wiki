@@ -1,68 +1,66 @@
-# 会议纪要 & 出勤记录
+# Meeting Minutes & Attendance Record
 
-## 会议 1（Sprint 1 计划会议）
-- **日期**: 2025-3-15
-- **出席成员**: 陈彦同, 曹宇晨, 李睿珂, 申泽宇, 周润聪
-- **讨论内容**:
-  1. 各成员的任务讨论和修改
-  2. 前端主界面的初步设计
-  3. 确定前后端配合编程的方式
-  4. 完善仓库建设
-- **决策**:
-  - 前后端工作在22号之前完成
-  - ppt在24号之前完成
-  - 在前后端工作完成之后进行第一轮测试
+## Meeting 1 (Sprint 1 Planning Meeting)
+- **Date**: 2025-3-15
+- **Attendees**: Chen Yantong, Cao Yuchen, Li Ruike, Shen Zeyu, Zhou Runcong
+- **Discussion Topics**:
+  1. Task discussion and revision for each member
+  2. Initial design of the front-end main interface
+  3. Confirmation of front-end and back-end integration method
+  4. Repository setup and improvement
+- **Decisions**:
+  - Front-end and back-end work to be completed by the 22nd
+  - PPT to be completed by the 24th
+  - First round of testing to be conducted after front-end and back-end are completed
 
-## 会议 2（Sprint 1 状态会议）
-- **日期**: 2025-3-19
-- **出席成员**: 陈彦同, 曹宇晨, 李睿珂, 申泽宇, 周润聪
-- **讨论内容**:
-  1. sprint1中期结果交付（前端框架）
-  2. 后端规划
-  3. 文档部分完成
+## Meeting 2 (Sprint 1 Status Meeting)
+- **Date**: 2025-3-19
+- **Attendees**: Chen Yantong, Cao Yuchen, Li Ruike, Shen Zeyu, Zhou Runcong
+- **Discussion Topics**:
+  1. Mid-sprint deliverables (front-end framework)
+  2. Back-end planning
+  3. Partial completion of documentation
 
-- **决策**:
-  - 询问老师关于常规用户折扣的问题
-  - 询问老师关于每周/每日收入统计的相关问题
-  - 后端大致规划
-  
-## 会议 3（Sprint 2 计划会议）
-- **日期**: 2025-3-30
-- **出席成员**: 陈彦同, 曹宇晨, 李睿珂, 申泽宇, 周润聪
-- **讨论内容**:
-  1. sprint2各成员工作
-  2. 后两个阶段大致工作规划
-- **决策**:
-  - 成员工作内容确定
-  -移动端于sprint2完成
+- **Decisions**:
+  - Consult the instructor regarding regular user discounts
+  - Consult the instructor about weekly/daily income statistics
+  - General planning for the back-end
 
+## Meeting 3 (Sprint 2 Planning Meeting)
+- **Date**: 2025-3-30
+- **Attendees**: Chen Yantong, Cao Yuchen, Li Ruike, Shen Zeyu, Zhou Runcong
+- **Discussion Topics**:
+  1. Task distribution for Sprint 2
+  2. General work plan for the final two stages
+- **Decisions**:
+  - Member responsibilities confirmed
+  - Mobile version to be completed during Sprint 2
 
-## 出勤记录
-| 成员 | 计划会议 | 会议 2 | 会议 3 |
-|------|--------|--------|--------|
-| 陈彦同  | √ | √ | √ |
-| 曹宇晨  | √ | √ | √ |
-| 李睿珂  | √ | √ | √ |
-| 申泽宇  | √ | √ | √ |
-| 周润聪  | √ | √ | √ |
+## Attendance Record
+| Member     | Planning Meeting | Meeting 2 | Meeting 3 |
+|------------|------------------|-----------|-----------|
+| Chen Yantong | √              | √         | √         |
+| Cao Yuchen   | √              | √         | √         |
+| Li Ruike     | √              | √         | √         |
+| Shen Zeyu    | √              | √         | √         |
+| Zhou Runcong | √              | √         | √         |
 
-## 会议 4（Sprint 3 计划会议）
-- **日期**: 2025-4-10
-- **出席成员**: 陈彦同, 曹宇晨, 李睿珂, 申泽宇, 周润聪
-- **讨论内容**:
-  1. sprint3各成员工作
-  2. 后面大致工作规划
-- **决策**:
-  - 修改用户界面以及管理员界面设计
-  - 数据库完善
-  - 修改移动端
+## Meeting 4 (Sprint 3 Planning Meeting)
+- **Date**: 2025-4-10
+- **Attendees**: Chen Yantong, Cao Yuchen, Li Ruike, Shen Zeyu, Zhou Runcong
+- **Discussion Topics**:
+  1. Task distribution for Sprint 3
+  2. Overall planning for the remaining work
+- **Decisions**:
+  - Modify user and admin interface designs
+  - Improve the database
+  - Refine the mobile version
 
-
-## 出勤记录
-| 成员 | 计划会议 | 会议 2 | 会议 3 | 会议 4 |
-|------|--------|--------|--------|--------|
-| 陈彦同  | √ | √ | √ | √ |
-| 曹宇晨  | √ | √ | √ | √ |
-| 李睿珂  | √ | √ | √ | √ |
-| 申泽宇  | √ | √ | √ | √ |
-| 周润聪  | √ | √ | √ | √ |
+## Attendance Record
+| Member     | Planning Meeting | Meeting 2 | Meeting 3 | Meeting 4 |
+|------------|------------------|-----------|-----------|-----------|
+| Chen Yantong | √              | √         | √         | √         |
+| Cao Yuchen   | √              | √         | √         | √         |
+| Li Ruike     | √              | √         | √         | √         |
+| Shen Zeyu    | √              | √         | √         | √         |
+| Zhou Runcong | √              | √         | √         | √         |
