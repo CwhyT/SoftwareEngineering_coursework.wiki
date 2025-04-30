@@ -12,6 +12,7 @@
   - Front-end and back-end work to be completed by the 22nd
   - PPT to be completed by the 24th
   - First round of testing to be conducted after front-end and back-end are completed
+
 **Attendance Record**
 
 | Member         | Planning Meeting |
@@ -35,6 +36,7 @@
   - Consult the instructor regarding regular user discounts
   - Consult the instructor about weekly/daily income statistics
   - General planning for the back-end
+
 **Attendance Record**
 
 | Member         | Planning Meeting | Meeting 2 |
