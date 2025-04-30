@@ -1,22 +1,32 @@
-# Sprint 1 结果
+# Sprint 1 Results
 
-## ✅ 完成情况
-| 任务 | 负责人 | 状态 |
-|------|--------|------|
-| 用户注册 & 登录页面 | 申泽宇 | √/× |
-| 基础的数据库 | 李睿珂 | √/× |
-| 主界面及应用页大概设计 | 申泽宇 | √/× |
-| 基础 API | 李睿珂 | √/× |
-| 第一轮的测试 | 曹宇晨 | √/× |
-| sprint1答辩所需ppt及其他文档 | 周润聪 | √/× |
-| 功能齐全的github仓库 | 陈彦同 | √/× |
+## ✅ Completion Status
 
-## Sprint 1 复盘
-### 成功点
-- 待总结
+| Task                                  | Assignee     | Status  |
+|---------------------------------------|--------------|---------|
+| User registration & login page        | Shen Zeyu    | √       |
+| Basic database setup                  | Li Ruike     | √       |
+| Homepage & overview UI draft          | Shen Zeyu    | √       |
+| Basic API implementation              | Li Ruike     | √       |
+| First round of testing                | Cao Yuchen   | √       |
+| Sprint 1 presentation and documents   | Zhou Runcong | √       |
+| Functional GitHub repository          | Chen Yantong | √       |
 
-### 遇到的问题
-- **待填写
+## 🧠 Sprint 1 Retrospective
 
-### 改进方案（Sprint 2）
-- **待定
+### ✅ What Went Well
+- Team members collaborated efficiently and stayed on schedule  
+- Successfully completed core user functions (login & registration)  
+- All members actively participated in planning and documentation  
+- The GitHub repository was set up clearly and used consistently  
+
+### ⚠️ Challenges Encountered
+- Time estimation for backend API development was slightly optimistic  
+- Some minor UI bugs during integration  
+- Frontend and backend coordination took extra time in the beginning  
+
+### 🔧 Improvement Plan (for Sprint 2)
+- Start early integration between frontend and backend  
+- Allocate buffer time for testing and bug fixing  
+- Continue using GitHub issues to improve task clarity and traceability  
+- Add more mobile responsiveness in the UI components
