@@ -12,6 +12,16 @@
   - Front-end and back-end work to be completed by the 22nd
   - PPT to be completed by the 24th
   - First round of testing to be conducted after front-end and back-end are completed
+**Attendance Record**
+
+| Member         | Planning Meeting |
+|----------------|------------------|
+| Chen Yantong   | √                |
+| Cao Yuchen     | √                |
+| Li Ruike       | √                |
+| Shen Zeyu      | √                |
+| Zhou Runcong   | √                |
+
 
 ## Meeting 2 (Sprint 1 Status Meeting)
 - **Date**: 2025-3-19
@@ -25,6 +35,16 @@
   - Consult the instructor regarding regular user discounts
   - Consult the instructor about weekly/daily income statistics
   - General planning for the back-end
+**Attendance Record**
+
+| Member         | Planning Meeting | Meeting 2 |
+|----------------|------------------|-----------|
+| Chen Yantong   | √                | √         |
+| Cao Yuchen     | √                | √         |
+| Li Ruike       | √                | √         |
+| Shen Zeyu      | √                | √         |
+| Zhou Runcong   | √                | √         |
+
 
 ## Meeting 3 (Sprint 2 Planning Meeting)
 - **Date**: 2025-3-30
@@ -35,6 +55,8 @@
 - **Decisions**:
   - Member responsibilities confirmed
   - Mobile version to be completed during Sprint 2
+
+**Attendance Record**
 
 | Member     | Planning Meeting | Meeting 2 | Meeting 3 |
 |------------|------------------|-----------|-----------|
@@ -55,6 +77,7 @@
   - Improve the database
   - Refine the mobile version
 
+**Attendance Record**
 | Member     | Planning Meeting | Meeting 2 | Meeting 3 | Meeting 4 |
 |------------|------------------|-----------|-----------|-----------|
 | Chen Yantong | √              | √         | √         | √         |
