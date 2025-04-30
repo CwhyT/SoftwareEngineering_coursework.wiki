@@ -6,7 +6,7 @@
 |----------------------------------------------|--------------|------------|
 | Frontend bug fixes & layout update           | Shen Zeyu    | Completed  |
 | Backend API connection & sync                | Li Ruike     | Completed  |
-| Sprint 2 presentation script & repo management | Chen Yantong | Completed  |
+| Sprint 2 presentation script                 | Chen Yantong | Completed  |
 | Initial mobile view structure                | Shen Zeyu    | Completed  |
 | API test fixes and coverage                  | Cao Yuchen   | Completed  |
 | All documentation work                       | Zhou Runcong | Completed  |
