@@ -36,7 +36,6 @@
   - Member responsibilities confirmed
   - Mobile version to be completed during Sprint 2
 
-## Attendance Record
 | Member     | Planning Meeting | Meeting 2 | Meeting 3 |
 |------------|------------------|-----------|-----------|
 | Chen Yantong | √              | √         | √         |
@@ -56,7 +55,6 @@
   - Improve the database
   - Refine the mobile version
 
-## Attendance Record
 | Member     | Planning Meeting | Meeting 2 | Meeting 3 | Meeting 4 |
 |------------|------------------|-----------|-----------|-----------|
 | Chen Yantong | √              | √         | √         | √         |
