@@ -119,7 +119,7 @@
 
 ### Meeting 6 (Sprint 4 Status Meeting)
 
-- **Date**: 2025-4-22  
+- **Date**: 2025-4-27  
 - **Attendees**: Chen Yantong, Cao Yuchen, Li Ruike, Shen Zeyu, Zhou Runcong  
 
 - **Discussion Topics**:  
